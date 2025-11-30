@@ -1,0 +1,6 @@
+@RangeFinder_HostAddress = http://localhost:5244
+
+GET {{RangeFinder_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
